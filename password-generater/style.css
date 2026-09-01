@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: karla;
+}
+
+body {
+  background-color: #1c1c1c;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  width: 550px;
+  height: 550px;
+  background-color: #1f2937;
+  padding: 52px;
+  border-radius: 6px;
+}
+
+h1 {
+  color: white;
+  font-weight: bolder;
+  font-size: 40px;
+  margin-top: 32px;
+}
+
+span {
+  color: #4adf86;
+}
+
+p {
+  color: #d5d4d8;
+  margin-top: 10px;
+}
+
+.btn-generate {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 9px 17px 9px 15px;
+  margin: 30px 0px 15px 0px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #2f3e53;
+  margin: 16px 0px 0px 0px;
+  padding: 0;
+}
+
+.btn-password-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.btn-password {
+  display: none;
+  font-size: 1rem;
+  background-color: #273549;
+  color: #55f991;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 32px;
+  margin-top: 32px;
+}
+
+.btn-password.show {
+  display: flex;
+}
